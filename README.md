@@ -79,7 +79,7 @@ Note: alarm run 1 was also hit by a model outage (HTTP 503), and run 3 used diff
 ## Video
 
 - 60-second summary: https://youtube.com/shorts/KH6HwbRqFS4
-- Full uncut screen recording of the 7:30 and 8:30 runs (home screen blurred): [YOUTUBE LINK]
+- Full uncut screen recording of the 7:30 and 8:30 runs (home screen blurred): https://youtu.be/m_FC3OGzRAA
 
 ## Files
 
