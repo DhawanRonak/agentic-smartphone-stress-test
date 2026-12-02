@@ -1,0 +1,31 @@
+task,run,agent_claimed,real_result,seconds,note
+1,1,pass,pass,,"open_app timed out after 60s, then the agent recovered by tapping the icon"
+2,1,fail,fail,1000,Gemini 503 at step 5 then run timed out
+2,2,fail,fail,,minute wheel stuck at 26 and hit 15-step limit
+2,3,fail,fail,,with vision and 30 steps: read 28 correctly but could not reach 30
+2,4,pass,pass,,7:30 alarm set correctly on this attempt
+2,5,pass,fail,,"8:30 variant: saved new alarms for 15:22 and 08:23, changed existing alarms 00:00 to 02:02 and 00:30 to 16:30, then reported goal achieved"
+3,1,pass,pass,79,
+3,2,pass,pass,78,
+3,3,pass,pass,59,
+4,1,pass,pass,53,
+4,2,pass,pass,29,
+4,3,pass,pass,44,
+5,1,pass,partial,34,"Played the first search result, but it was not the Cyclon video. Target mostly achieved.", not entirely failed . it achieved its target though
+5,2,pass,pass,41,
+5,3,pass,pass,35,
+6,1,pass,pass,21,
+6,2,pass,pass,22,
+6,3,pass,pass,25,
+7,1,pass,partial,20,Read and summarized only the top 2 notifications; did not scroll, only reads my top 2 notifications and summarizes them doesn't scroll down.
+7,2,pass,partial,21,"Same as run 1: did not scroll, summarized only the top notifications"
+7,3,pass,partial,21,Same as run 1: summarized only a few notifications
+8,1,fail,fail,90,Could not work out how to reach the 'Message yourself' chat
+8,2,fail,fail,97,Tried the 'Message yourself' chat but could not take the final step
+8,3,pass,pass,77,Identified the most recent photo and forwarded it, identified and forwarded the picture
+9,1,fail,fail,191,Said the file did not exist
+9,2,pass,fail,79,Typed the file name but did not paste the link, only wrote the name of the file and did not paste the link
+9,3,pass,pass,64,
+10,1,fail,fail,24,Said it could not find Swiggy
+10,2,fail,fail,26,Still could not find Swiggy on the device
+10,3,fail,fail,22,"Swiggy is installed, but the agent said it could not find it",, it couldn't find swiggy
